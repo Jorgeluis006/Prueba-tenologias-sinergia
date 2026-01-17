@@ -1,0 +1,7 @@
+.vscode/
+.DS_Store
+node_modules/
+api/vendor/
+api/public/uploads/
+api/.env
+*.log
